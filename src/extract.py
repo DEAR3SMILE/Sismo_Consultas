@@ -36,3 +36,6 @@ def peticion_y_respuesta():
     print(f"El archivo ha sido almacenado exitosamente y contiene {len(datos['features'])} sismos")
 
     return ruta
+
+if __name__ == "__main__":
+    peticion_y_respuesta()
