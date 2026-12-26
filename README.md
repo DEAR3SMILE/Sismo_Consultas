@@ -16,4 +16,4 @@ Sismo_Consultas es un pipeline diseñado para extraer datos de USGS mediante su 
 3. Crear el entorno virtual: `python -m venv .venv`
 4. Activar el entorno virtual: `.venv\Scripts\Activate.ps1`
 5. Instalar las librerías: `pip install -r requirements.txt`
-6. Ejecutar: `python src/extract.py`
+6. Ejecutar: `python src/transform.py`
