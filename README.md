@@ -2,7 +2,7 @@
 
 ## Qué hace
 
-Sismo_Consultas es un pipeline diseñado para extraer datos de USGS mediante su API. Obtiene los sismos de un territorio, definido en la URL por latitudes y longitudes mínimas y máximas, desde una fecha inicial hasta el día de la consulta. El resultado se guarda en un archivo JSON en la carpeta data/raw.
+Sismo_Consultas es un pipeline diseñado para extraer datos de USGS mediante su API. Obtiene los sismos de un territorio, definido en la URL por latitudes y longitudes mínimas y máximas, desde una fecha inicial hasta el día de la consulta. El resultado se guarda en un archivo JSON en la carpeta data/raw.Luego de guardar el JSON, transform.py lo lee y convierte cada sismo en una fila con su identificador, fecha, magnitud, lugar, longitud, latitud y profundidad.
 
 ## Requerimientos
 
