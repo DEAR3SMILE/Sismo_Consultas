@@ -3,11 +3,11 @@ import requests as rq
 from pathlib import Path
 from datetime import datetime
 
-fecha_url = "2026-12-01"
+from config import fecha_url,minlatitude,minlongitude,minmagnitude,maxlatitude,maxlongitude
 
 def peticion_y_respuesta():
     
-    url = f"https://earthquake.usgs.gov/fdsnws/event/1/query?format=geojson&starttime={fecha_url}&minmagnitude=2.5&minlatitude=-4.2250&maxlatitude=15.8833&minlongitude=-81.8500&maxlongitude=-66.8483&eventtype=earthquake"
+    url = f"https://earthquake.usgs.gov/fdsnws/event/1/query?format=geojson&starttime={fecha_url}&minmagnitude={minmagnitude}&minlatitude={minlatitude}&maxlatitude={maxlatitude}&minlongitude={minlongitude}&maxlongitude={maxlongitude}&eventtype=earthquake"
 
     try:
         respuesta = rq.get(url=url,timeout=5)
