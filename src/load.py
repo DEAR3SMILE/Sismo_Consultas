@@ -13,7 +13,7 @@ def carga_DB(lista_sismos):
         user=os.getenv("POSTGRES_USER"),
         database=os.getenv("POSTGRES_DB"),
         password=os.getenv("POSTGRES_PASSWORD"),
-        host="localhost",
+        host=os.getenv("POSTGRES_HOST","localhost"),
         port="5432"
     )
 
